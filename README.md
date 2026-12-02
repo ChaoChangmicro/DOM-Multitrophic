@@ -1,2 +1,4 @@
 # DOM-Multirophic
 Multitrophic community organization and dissolved organic matter (DOM) chemodiversity across river networks: integrating environmental DNA, metagenomics, molecular characterization and incubation experiments.
+
+This repository contains the analytical workflows and R scripts for investigating the relationships between multitrophic community organization and dissolved organic matter (DOM) chemodiversity across river networks. By integrating environmental DNA metabarcoding, metagenomics, ultrahigh-resolution mass spectrometry (FT-ICR-MS) and laboratory incubation experiments, this study examines the spatial patterns of biological and molecular diversity, their ecological associations, and the potential roles of microbial carbon-processing pathways in shaping DOM functional diversity. Particular emphasis is placed on community composition, multitrophic network organization, molecular trait diversity and substrate-dependent metabolic potential.
